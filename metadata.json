@@ -1,0 +1,6 @@
+{
+  "name": "Innovation Radar",
+  "description": "Fetch trending cross-industry innovations, compose editorial newsletters, manage a persistent subscriber list with Google Apps Script Properties, and dispatch automatically via Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
